@@ -7,16 +7,19 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
+  <main class="container">
     <header class="page-header">
-      <h1>Task Statistics</h1>
-      <a href="index.html">Back to task list</a>
+      <div>
+        <p class="eyebrow">VISTULA · OVERVIEW</p>
+        <h1>Task Statistics</h1>
+      </div>
+      <a class="header-link" href="index.html"><span aria-hidden="true">←</span> Back to task list</a>
     </header>
 
     <p id="message" class="message"></p>
 
-    <section class="card">
-      <h2>Summary</h2>
+    <section class="card" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Summary</h2>
       <div class="stats-grid">
         <div class="stat-box">
           <span id="total-count" class="stat-number">0</span>
@@ -37,16 +40,16 @@
       </div>
     </section>
 
-    <section class="card">
-      <h2>Tasks per category</h2>
+    <section class="card" aria-labelledby="category-summary-heading">
+      <h2 id="category-summary-heading">Tasks per category</h2>
       <ul id="category-counts" class="category-counts"></ul>
     </section>
 
-    <section class="card">
+    <section class="card" aria-label="Statistics actions">
       <button type="button" id="refresh-button">Refresh Statistics</button>
       <p class="implemented-by">Implemented by student 79830</p>
     </section>
-  </div>
+  </main>
 
   <script src="statistics.js"></script>
 </body>
